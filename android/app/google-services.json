@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "664543279761",
+    "project_id": "islamic-audio-b98f0",
+    "storage_bucket": "islamic-audio-b98f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664543279761:android:2053840a1eca9ac7569d30",
+        "android_client_info": {
+          "package_name": "com.example.islamic_audio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC48y2lSNm2mG5wCht5aqVcOIivteXHj0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
